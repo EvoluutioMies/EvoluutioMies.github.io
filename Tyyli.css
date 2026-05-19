@@ -1,0 +1,135 @@
+/* Yleinen tyyli */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #2c5364);
+    color: white;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(90deg, #00c9ff, #92fe9d);
+    color: #003333;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Navigaatio */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #012f2f;
+    padding: 15px;
+}
+
+nav a {
+    color: #00ffc8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Sisältö */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,255,200,0.3);
+}
+
+/* Nappi */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffc8;
+    color: #003333;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00c9ff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #001f1f;
+}
+.card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.card a {
+    color: #00ffc8;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+/* Linkit yleisesti */
+a {
+    color: #00ffc8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Hover efekti */
+a:hover {
+    color: white;
+}
+a:hover {
+    color: white;
+    text-shadow: 0 0 5px #00ffc8;
+}
+p {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.08);
+    border-left: 4px solid #00ffc8;
+    border-radius: 10px;
+}
+h1 {
+    text-align: center;
+    margin: 30px auto;
+    color: white;
+}
+body {
+    margin: 0;
+    text-align: center;
+}
+.main-image {
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+    .main-image {
+        width: 95%;
+    }
+}
